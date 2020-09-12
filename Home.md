@@ -1,1 +1,2 @@
-Welcome to the CVCCGCPS wiki!
+Link
+[https://kit.socinno.com/4_2_e/](https://kit.socinno.com/4_2_e/)
